@@ -1,0 +1,26 @@
+{
+  "name": "uday-mahi-love-booklet",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A handmade-feeling digital keepsake: an A-to-Z vintage flipbook celebrating love and our little Jo.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/allura": "^5.2.5",
+    "@fontsource/cormorant-garamond": "^5.2.5",
+    "@fontsource/eb-garamond": "^5.2.5",
+    "@fontsource/great-vibes": "^5.2.5",
+    "@fontsource/playfair-display": "^5.2.5",
+    "framer-motion": "^13.0.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
+    "vite": "^8.2.0"
+  }
+}
