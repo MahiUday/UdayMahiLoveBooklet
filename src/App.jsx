@@ -4,12 +4,14 @@ import Toolbar from './components/Toolbar.jsx'
 import IndexDrawer from './components/IndexDrawer.jsx'
 import DustMotes from './components/DustMotes.jsx'
 import { useFlipSound } from './hooks/useFlipSound.js'
+import { useInstallPrompt } from './hooks/useInstallPrompt.js'
 import { CLOSING_INDEX } from './data/letters.js'
 
 export default function App() {
   const [current, setCurrent] = useState(0)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const { soundOn, toggle, playFlip } = useFlipSound()
+  const { canInstall, isStandalone, promptInstall } = useInstallPrompt()
   const bookRef = useRef(null)
 
   function jumpTo(target) {
@@ -29,6 +31,9 @@ export default function App() {
         soundOn={soundOn}
         onToggleSound={toggle}
         onOpenDrawer={() => setDrawerOpen(true)}
+        canInstall={canInstall}
+        isStandalone={isStandalone}
+        onInstall={promptInstall}
       />
 
       <IndexDrawer
